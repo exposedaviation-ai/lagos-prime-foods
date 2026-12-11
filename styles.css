@@ -235,6 +235,13 @@ ol {
   transform: translateY(-1px);
 }
 
+.btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
 .btn--primary {
   background-color: var(--color-forest-800);
   color: var(--color-white);

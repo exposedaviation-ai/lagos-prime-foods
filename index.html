@@ -599,7 +599,7 @@
           <span class="eyebrow">Get In Touch</span>
           <h2 class="section-title">Request a Wholesale Quote</h2>
           <p class="section-subtitle">
-            Fill out the form below to test the client-side validation and demo submission preview, or use the WhatsApp enquiry link.
+            Fill out the form below to send a real wholesale enquiry, or use the WhatsApp enquiry link.
           </p>
         </header>
 
@@ -644,9 +644,14 @@
             </div>
           </aside>
 
-          <!-- Validated Demo Enquiry Form -->
+          <!-- Validated Wholesale Enquiry Form (Formspree Basic HTML) -->
           <div class="contact-form-card">
-            <form id="enquiry-form" novalidate>
+            <form
+              id="enquiry-form"
+              action="https://formspree.io/f/xnpvpdkk"
+              method="POST"
+              novalidate
+            >
               <div class="form-grid">
                 <div class="form-group">
                   <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
@@ -743,9 +748,9 @@
 
               <div class="form-footer">
                 <p class="form-demo-note">
-                  <strong>Demo Form:</strong> Validates locally in your browser. Nothing is sent to a server.
+                  Required fields are marked with <strong>*</strong>. Enquiries are sent via Formspree.
                 </p>
-                <button class="btn btn--accent" type="submit">Submit Demo Enquiry</button>
+                <button class="btn btn--accent" id="enquiry-submit-btn" type="submit">Send Wholesale Enquiry</button>
               </div>
             </form>
 

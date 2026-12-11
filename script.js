@@ -215,13 +215,31 @@ function setFieldError(inputEl, errorEl, message) {
 }
 
 /**
- * Validates the wholesale enquiry form locally and displays a clear demo confirmation.
+ * Validates the wholesale enquiry form locally before allowing a real POST to Formspree,
+ * and prevents accidental duplicate submissions while submitting.
  */
 function initEnquiryForm() {
   const form = document.getElementById('enquiry-form');
   const feedbackEl = document.getElementById('form-feedback');
+  const submitBtn = document.getElementById('enquiry-submit-btn');
 
   if (!form || !feedbackEl) return;
+
+  let isSubmitting = false;
+  const defaultSubmitText = submitBtn ? submitBtn.textContent : 'Send Wholesale Enquiry';
+
+  function resetSubmissionState() {
+    isSubmitting = false;
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = defaultSubmitText;
+    }
+  }
+
+  // Restore button state if user returns via browser Back button after Formspree confirmation
+  window.addEventListener('pageshow', () => {
+    resetSubmissionState();
+  });
 
   const fields = {
     fullName: {
@@ -288,8 +306,10 @@ function initEnquiryForm() {
   });
 
   form.addEventListener('submit', (event) => {
-    // Stop the browser from reloading the page (no backend server is connected)
-    event.preventDefault();
+    if (isSubmitting) {
+      event.preventDefault();
+      return;
+    }
 
     let firstInvalidInput = null;
     let isFormValid = true;
@@ -305,6 +325,7 @@ function initEnquiryForm() {
     });
 
     if (!isFormValid) {
+      event.preventDefault();
       renderFeedback(feedbackEl, {
         type: 'error',
         title: 'Please check the highlighted fields',
@@ -316,46 +337,21 @@ function initEnquiryForm() {
       return;
     }
 
-    // Collect validated form values
-    const businessInput = document.getElementById('business-name');
-    const summaryData = {
-      fullName: fields.fullName.input.value.trim(),
-      businessName: businessInput ? businessInput.value.trim() : '',
-      phone: fields.phone.input.value.trim(),
-      email: fields.email.input.value.trim(),
-      product: fields.product.input.value.trim(),
-      quantity: fields.quantity.input.value.trim(),
-      message: fields.message.input.value.trim(),
-    };
-
-    const whatsappSummary = [
-      `Hello ${SITE_CONFIG.businessName},`,
-      `Name: ${summaryData.fullName}`,
-      summaryData.businessName ? `Business: ${summaryData.businessName}` : null,
-      `Phone: ${summaryData.phone}`,
-      `Email: ${summaryData.email}`,
-      `Product: ${summaryData.product}`,
-      `Quantity: ${summaryData.quantity}`,
-      `Notes: ${summaryData.message}`,
-    ]
-      .filter(Boolean)
-      .join('\n');
-
-    renderFeedback(feedbackEl, {
-      type: 'success',
-      title: 'Demo Validation Successful (No Server Submission)',
-      body: `Thank you, ${summaryData.fullName}. Your enquiry for ${summaryData.quantity}x ${summaryData.product} passed browser validation. Because this is a frontend-only demo site, no data was sent to a server.`,
-      whatsappUrl: buildWhatsAppUrl(whatsappSummary),
-    });
-
-    form.reset();
+    // Validated: allow the browser to perform a real POST to Formspree
+    // while disabling the submit button to prevent duplicate submissions.
+    isSubmitting = true;
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending Enquiry...';
+    }
+    feedbackEl.hidden = true;
   });
 }
 
 /**
  * Safely renders the form feedback alert box using DOM nodes (prevents XSS).
  * @param {HTMLElement} container
- * @param {{type: 'success'|'error', title: string, body: string, whatsappUrl?: string}} options
+ * @param {{type: 'success'|'error', title: string, body: string}} options
  */
 function renderFeedback(container, options) {
   container.className = `form-feedback form-feedback--${options.type}`;
@@ -368,16 +364,6 @@ function renderFeedback(container, options) {
   const paragraph = document.createElement('p');
   paragraph.textContent = options.body;
   container.appendChild(paragraph);
-
-  if (options.whatsappUrl) {
-    const waLink = document.createElement('a');
-    waLink.className = 'btn btn--whatsapp btn--sm';
-    waLink.href = options.whatsappUrl;
-    waLink.target = '_blank';
-    waLink.rel = 'noopener noreferrer';
-    waLink.textContent = 'Preview Summary in WhatsApp (Placeholder)';
-    container.appendChild(waLink);
-  }
 
   container.hidden = false;
 }
