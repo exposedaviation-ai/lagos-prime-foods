@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lagos Prime Foods | Wholesale Nigerian Food Distribution</title>
+  <meta name="description" content="Lagos Prime Foods is a fictional wholesale Nigerian food distribution showcase supplying parboiled rice, honey beans, yellow garri, palm oil, maize, and egusi across Lagos.">
+
+  <!-- Google Fonts for elegant serif headings and clean body typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Accessibility skip link for keyboard users -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Demo Notice Bar -->
+  <div class="announcement-bar" role="note">
+    <strong>Demo Showcase:</strong> Fictional business with illustrative sample prices &amp; testimonials. Replace the placeholder WhatsApp number (<code>2348000000000</code>) before real use.
+  </div>
+
+  <!-- Site Header & Responsive Navigation -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="#top" aria-label="Lagos Prime Foods Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22V8"/>
+            <path d="M12 8C12 4.5 9.5 2 6 2c0 3.5 2.5 6 6 6Z"/>
+            <path d="M12 8c0-3.5 2.5-6 6-6 0 3.5-2.5 6-6 6Z"/>
+            <path d="M12 14c-3.5 0-6-2.5-6-6 3.5 0 6 2.5 6 6Z"/>
+            <path d="M12 14c3.5 0 6-2.5 6-6-3.5 0-6 2.5-6 6Z"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Lagos Prime Foods</span>
+          <span class="brand-tagline">Wholesale Distribution</span>
+        </span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Open navigation menu"
+      >
+        <svg class="nav-toggle-icon nav-toggle-icon--open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+        <svg class="nav-toggle-icon nav-toggle-icon--close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+
+      <nav class="nav-menu" id="primary-navigation" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#about">About Us</a></li>
+          <li><a class="nav-link" href="#products">Products</a></li>
+          <li><a class="nav-link" href="#why-us">Why Choose Us</a></li>
+          <li><a class="nav-link" href="#how-to-order">How to Order</a></li>
+          <li><a class="nav-link" href="#testimonials">Reviews</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn--accent btn--sm" href="#contact">Request Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">Lagos Wholesale Staple Distribution</span>
+          <h1 class="hero-title">
+            Reliable Bulk Supply of <span>Authentic Nigerian Staples</span>
+          </h1>
+          <p class="hero-description">
+            Connecting Lagos supermarkets, restaurants, caterers, and bulk buyers with carefully sorted rice, honey beans, garri, palm oil, maize, and melon seeds — packed for freshness and delivered on schedule.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#products">Browse Product Catalogue</a>
+            <!-- Placeholder WhatsApp number: replace 2348000000000 with your real number -->
+            <a
+              class="btn btn--outline"
+              href="https://wa.me/2348000000000?text=Hello%20Lagos%20Prime%20Foods%2C%20I%20would%20like%20to%20request%20a%20wholesale%20price%20list."
+              target="_blank"
+              rel="noopener noreferrer"
+              data-whatsapp-link
+            >
+              WhatsApp Enquiry (Placeholder)
+            </a>
+          </div>
+
+          <div class="hero-stats" aria-label="Illustrative wholesale highlights">
+            <div>
+              <span class="stat-value">25kg &amp; 50kg</span>
+              <span class="stat-label">Standard Wholesale Packs</span>
+            </div>
+            <div>
+              <span class="stat-value">24–48 hrs</span>
+              <span class="stat-label">Illustrative Lagos Dispatch</span>
+            </div>
+            <div>
+              <span class="stat-value">6 Core Staples</span>
+              <span class="stat-label">Cleaned &amp; Moisture-Checked</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <figure class="hero-image-frame">
+            <img
+              src="images/hero-lagos-foods.jpg"
+              alt="Open burlap sacks and woven baskets filled with Nigerian long-grain rice, honey beans, yellow garri, dried maize, and a glass bottle of red palm oil on a warm wooden table"
+              width="1200"
+              height="900"
+            >
+          </figure>
+          <aside class="hero-badge-card" aria-label="Wholesale focus highlight">
+            <strong>Direct Sourcing Model</strong>
+            <p>Farm-gate aggregation across Niger, Benue, Ogun, and Edo States into our Lagos hub.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="section section--cream" id="about">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img
+            src="images/about-warehouse.jpg"
+            alt="Clean Nigerian food distribution warehouse showing neatly stacked grain and bean sacks on wooden pallets with sample inspection baskets"
+            width="1000"
+            height="750"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="about-content">
+          <span class="eyebrow">About Lagos Prime Foods</span>
+          <h2 class="section-title">Built for Consistent Quality in Every Bag</h2>
+          <p class="section-subtitle">
+            Lagos Prime Foods is a fictional wholesale food distribution company designed to demonstrate how modern Nigerian agribusinesses present transparent sourcing, clean packaging, and dependable B2B delivery.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <span class="pillar-icon" aria-hidden="true">01</span>
+              <div>
+                <h3>Direct Mill &amp; Farm Partnerships</h3>
+                <p>We work directly with verified regional mills and farming cooperatives to keep grain quality uniform across every batch.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-icon" aria-hidden="true">02</span>
+              <div>
+                <h3>Stone-Free &amp; Moisture-Tested</h3>
+                <p>Every consignment is screened for debris, moisture stability, and accurate sack weight before entering storage.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-icon" aria-hidden="true">03</span>
+              <div>
+                <h3>Scheduled Lagos &amp; Ogun Delivery</h3>
+                <p>Dedicated van and truck routes covering Ikeja, Lekki, Victoria Island, Surulere, and major trade markets.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Catalogue Section -->
+    <section class="section" id="products">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow">Wholesale Catalogue</span>
+          <h2 class="section-title">Core Nigerian Food Staples</h2>
+          <p class="section-subtitle">
+            Filter by staple category below, click <strong>Enquire Now</strong> to pre-fill the quote form, or start a product-specific WhatsApp message.
+          </p>
+        </header>
+
+        <!-- Explicit Illustrative Price Disclaimer -->
+        <div class="price-disclaimer" role="note">
+          <div>
+            <strong>Illustrative Pricing Notice:</strong> All prices listed below are sample wholesale figures for demonstration purposes only and do not represent live supplier or market prices.
+          </div>
+          <a class="btn btn--primary btn--sm" href="#contact">Request Custom Quote</a>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="filter-bar" role="group" aria-label="Filter products by category">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All Staples (6)</button>
+          <button class="filter-btn" type="button" data-filter="grains" aria-pressed="false">Grains &amp; Rice</button>
+          <button class="filter-btn" type="button" data-filter="legumes" aria-pressed="false">Beans &amp; Seeds</button>
+          <button class="filter-btn" type="button" data-filter="pantry" aria-pressed="false">Garri &amp; Palm Oil</button>
+        </div>
+
+        <!-- Product Cards Grid -->
+        <div class="product-grid" id="product-grid">
+          <!-- Product 1: Rice -->
+          <article class="product-card" data-category="grains">
+            <div class="product-media">
+              <img
+                src="images/product-rice.jpg"
+                alt="Nigerian long-grain parboiled rice in an open burlap sack with a wooden scoop"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+              <span class="product-category-tag">Grains &amp; Rice</span>
+            </div>
+            <div class="product-body">
+              <span class="product-meta">Sortex-Cleaned • 50kg Bag</span>
+              <h3 class="product-title">Premium Parboiled Long-Grain Rice</h3>
+              <p class="product-desc">Stone-free, non-sticky long-grain rice milled for restaurants, catering kitchens, and retail shelves.</p>
+              <div class="product-price-box">
+                <span class="price-label">Illustrative Sample Price</span>
+                <span class="price-value">&#8358;78,500 <span class="price-unit">/ 50kg bag</span></span>
+              </div>
+              <div class="product-actions">
+                <button
+                  class="btn btn--primary btn--sm js-enquire-btn"
+                  type="button"
+                  data-product="Premium Parboiled Long-Grain Rice (50kg Bag)"
+                >
+                  Enquire Now
+                </button>
+                <a
+                  class="btn btn--whatsapp btn--sm js-product-wa"
+                  href="https://wa.me/2348000000000?text=Hello%20Lagos%20Prime%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20Premium%20Parboiled%20Long-Grain%20Rice%20(50kg%20Bag)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-product="Premium Parboiled Long-Grain Rice (50kg Bag)"
+                >
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2: Beans -->
+          <article class="product-card" data-category="legumes">
+            <div class="product-media">
+              <img
+                src="images/product-beans.jpg"
+                alt="Nigerian Oloyin honey beans in a ceramic bowl beside an open burlap sack"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+              <span class="product-category-tag">Beans &amp; Seeds</span>
+            </div>
+            <div class="product-body">
+              <span class="product-meta">Hand-Picked • 50kg Bag</span>
+              <h3 class="product-title">Oloyin Honey Beans</h3>
+              <p class="product-desc">Naturally sweet, fast-cooking brown Nigerian honey beans cleaned and sealed against storage pests.</p>
+              <div class="product-price-box">
+                <span class="price-label">Illustrative Sample Price</span>
+                <span class="price-value">&#8358;92,000 <span class="price-unit">/ 50kg bag</span></span>
+              </div>
+              <div class="product-actions">
+                <button
+                  class="btn btn--primary btn--sm js-enquire-btn"
+                  type="button"
+                  data-product="Oloyin Honey Beans (50kg Bag)"
+                >
+                  Enquire Now
+                </button>
+                <a
+                  class="btn btn--whatsapp btn--sm js-product-wa"
+                  href="https://wa.me/2348000000000?text=Hello%20Lagos%20Prime%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20Oloyin%20Honey%20Beans%20(50kg%20Bag)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-product="Oloyin Honey Beans (50kg Bag)"
+                >
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3: Garri -->
+          <article class="product-card" data-category="pantry">
+            <div class="product-media">
+              <img
+                src="images/product-garri.jpg"
+                alt="Golden yellow Nigerian garri cassava granules in a woven basket with a wooden scoop"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+              <span class="product-category-tag">Garri &amp; Palm Oil</span>
+            </div>
+            <div class="product-body">
+              <span class="product-meta">Dry-Roasted • 50kg Sack</span>
+              <h3 class="product-title">Ijebu &amp; Golden Yellow Garri</h3>
+              <p class="product-desc">Crisp, evenly fermented cassava flakes available in golden palm-enriched yellow or classic tangy Ijebu white.</p>
+              <div class="product-price-box">
+                <span class="price-label">Illustrative Sample Price</span>
+                <span class="price-value">&#8358;46,000 <span class="price-unit">/ 50kg sack</span></span>
+              </div>
+              <div class="product-actions">
+                <button
+                  class="btn btn--primary btn--sm js-enquire-btn"
+                  type="button"
+                  data-product="Ijebu & Golden Yellow Garri (50kg Sack)"
+                >
+                  Enquire Now
+                </button>
+                <a
+                  class="btn btn--whatsapp btn--sm js-product-wa"
+                  href="https://wa.me/2348000000000?text=Hello%20Lagos%20Prime%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20Ijebu%20%26%20Golden%20Yellow%20Garri%20(50kg%20Sack)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-product="Ijebu & Golden Yellow Garri (50kg Sack)"
+                >
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 4: Palm Oil -->
+          <article class="product-card" data-category="pantry">
+            <div class="product-media">
+              <img
+                src="images/product-palm-oil.jpg"
+                alt="Pure unrefined Nigerian red palm oil in a clear glass bottle with fresh palm fruits"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+              <span class="product-category-tag">Garri &amp; Palm Oil</span>
+            </div>
+            <div class="product-body">
+              <span class="product-meta">Unrefined • 25 Litres Keg</span>
+              <h3 class="product-title">Pure Red Palm Oil</h3>
+              <p class="product-desc">Rich, aromatic, unadulterated red palm oil pressed in Ondo &amp; Edo mills and sealed in food-grade 25L kegs.</p>
+              <div class="product-price-box">
+                <span class="price-label">Illustrative Sample Price</span>
+                <span class="price-value">&#8358;42,500 <span class="price-unit">/ 25L keg</span></span>
+              </div>
+              <div class="product-actions">
+                <button
+                  class="btn btn--primary btn--sm js-enquire-btn"
+                  type="button"
+                  data-product="Pure Red Palm Oil (25 Litres Keg)"
+                >
+                  Enquire Now
+                </button>
+                <a
+                  class="btn btn--whatsapp btn--sm js-product-wa"
+                  href="https://wa.me/2348000000000?text=Hello%20Lagos%20Prime%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20Pure%20Red%20Palm%20Oil%20(25%20Litres%20Keg)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-product="Pure Red Palm Oil (25 Litres Keg)"
+                >
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 5: Maize -->
+          <article class="product-card" data-category="grains">
+            <div class="product-media">
+              <img
+                src="images/product-maize.jpg"
+                alt="Dried Nigerian yellow maize kernels in a burlap sack and wooden bowl"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+              <span class="product-category-tag">Grains &amp; Rice</span>
+            </div>
+            <div class="product-body">
+              <span class="product-meta">Low Moisture • 50kg Bag</span>
+              <h3 class="product-title">Dried Yellow Maize (Corn)</h3>
+              <p class="product-desc">Sun-dried, bright yellow whole maize kernels graded for food millers, pap producers, and commercial kitchens.</p>
+              <div class="product-price-box">
+                <span class="price-label">Illustrative Sample Price</span>
+                <span class="price-value">&#8358;44,000 <span class="price-unit">/ 50kg bag</span></span>
+              </div>
+              <div class="product-actions">
+                <button
+                  class="btn btn--primary btn--sm js-enquire-btn"
+                  type="button"
+                  data-product="Dried Yellow Maize (50kg Bag)"
+                >
+                  Enquire Now
+                </button>
+                <a
+                  class="btn btn--whatsapp btn--sm js-product-wa"
+                  href="https://wa.me/2348000000000?text=Hello%20Lagos%20Prime%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20Dried%20Yellow%20Maize%20(50kg%20Bag)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-product="Dried Yellow Maize (50kg Bag)"
+                >
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 6: Egusi -->
+          <article class="product-card" data-category="legumes">
+            <div class="product-media">
+              <img
+                src="images/product-egusi.jpg"
+                alt="Shelled creamy-white Nigerian egusi melon seeds in a dark wooden bowl"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+              <span class="product-category-tag">Beans &amp; Seeds</span>
+            </div>
+            <div class="product-body">
+              <span class="product-meta">Machine-Shelled • 25kg Bag</span>
+              <h3 class="product-title">Shelled Egusi (Melon Seeds)</h3>
+              <p class="product-desc">Plump, oil-rich white melon seeds thoroughly winnowed and packed clean for restaurants and food packagers.</p>
+              <div class="product-price-box">
+                <span class="price-label">Illustrative Sample Price</span>
+                <span class="price-value">&#8358;68,000 <span class="price-unit">/ 25kg bag</span></span>
+              </div>
+              <div class="product-actions">
+                <button
+                  class="btn btn--primary btn--sm js-enquire-btn"
+                  type="button"
+                  data-product="Shelled Egusi Melon Seeds (25kg Bag)"
+                >
+                  Enquire Now
+                </button>
+                <a
+                  class="btn btn--whatsapp btn--sm js-product-wa"
+                  href="https://wa.me/2348000000000?text=Hello%20Lagos%20Prime%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20Shelled%20Egusi%20Melon%20Seeds%20(25kg%20Bag)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-product="Shelled Egusi Melon Seeds (25kg Bag)"
+                >
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section section--forest" id="why-us">
+      <div class="container">
+        <header class="section-header section-header--center">
+          <span class="eyebrow">Why Choose Us</span>
+          <h2 class="section-title">Wholesale Standards You Can Plan Around</h2>
+          <p class="section-subtitle">
+            Designed for kitchens, retail stores, and institutional buyers who cannot afford delayed stock or inconsistent grain grades.
+          </p>
+        </header>
+
+        <div class="benefits-grid">
+          <article class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">&#10003;</div>
+            <h3>Verified Bag Weights</h3>
+            <p>Every 25kg and 50kg sack is calibrated on digital floor scales prior to loading so you receive full commercial weight.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">&#9733;</div>
+            <h3>Clean, Stone-Free Stock</h3>
+            <p>Multi-stage winnowing and sieving minimise kitchen prep time and reduce waste for catering operations.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">&#9878;</div>
+            <h3>Flexible Mixed Orders</h3>
+            <p>Combine rice, honey beans, garri, palm oil, maize, and egusi in a single pallet or van drop.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">&#9951;</div>
+            <h3>Tracked Lagos Dispatch</h3>
+            <p>Clear delivery windows across Mainland and Island zones with direct driver coordination on arrival.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ordering Steps Section -->
+    <section class="section section--cream" id="how-to-order">
+      <div class="container">
+        <header class="section-header section-header--center">
+          <span class="eyebrow">Simple Ordering Process</span>
+          <h2 class="section-title">From Enquiry to Warehouse Delivery in 4 Steps</h2>
+          <p class="section-subtitle">
+            Whether you are restocking a supermarket aisle or supplying a 500-guest event, ordering is straightforward.
+          </p>
+        </header>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-number">1</span>
+            <h3>Select Your Staples</h3>
+            <p>Review our catalogue above and pick the bags, sacks, or 25L kegs your kitchen or store needs.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">2</span>
+            <h3>Submit Quote or WhatsApp</h3>
+            <p>Click <strong>Enquire Now</strong> to pre-fill the form below or message our trade desk on WhatsApp.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">3</span>
+            <h3>Confirm Current Rate</h3>
+            <p>Receive an updated market proforma invoice reflecting exact batch pricing and delivery fees.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">4</span>
+            <h3>Receive Scheduled Delivery</h3>
+            <p>Your sealed consignment is dispatched from our Lagos hub directly to your store or kitchen.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials Section (Clearly Marked Illustrative) -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow">Client Feedback</span>
+          <h2 class="section-title">What Buyers Say About Working With Us</h2>
+          <p class="section-subtitle">
+            Sample feedback showcasing how hospitality, supermarket, and catering buyers evaluate wholesale reliability.
+          </p>
+        </header>
+
+        <div class="illustrative-banner" role="note">
+          <strong>Illustrative Testimonials Only:</strong> The buyer quotes below are fictional examples included to demonstrate layout and social proof for this demo project.
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div>
+              <span class="testimonial-tag">Illustrative Example</span>
+              <p class="testimonial-quote">
+                &ldquo;Having stone-free parboiled rice and clean Oloyin beans delivered together every Monday morning has saved our kitchen hours of manual sorting.&rdquo;
+              </p>
+            </div>
+            <footer class="testimonial-author">
+              <strong>Tunde Adebayo</strong>
+              <span>Procurement Lead, Victoria Island Bistro (Illustrative)</span>
+            </footer>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <span class="testimonial-tag">Illustrative Example</span>
+              <p class="testimonial-quote">
+                &ldquo;Consistent 25L palm oil quality and sealed 50kg garri sacks keep our retail customers coming back. Communication before dispatch is always clear.&rdquo;
+              </p>
+            </div>
+            <footer class="testimonial-author">
+              <strong>Chidinma Okafor</strong>
+              <span>Store Manager, Ikeja Neighbourhood Mart (Illustrative)</span>
+            </footer>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <span class="testimonial-tag">Illustrative Example</span>
+              <p class="testimonial-quote">
+                &ldquo;Mixed wholesale ordering lets us combine maize, egusi, and rice on a single invoice instead of chasing four separate market vendors.&rdquo;
+              </p>
+            </div>
+            <footer class="testimonial-author">
+              <strong>Amina Bello</strong>
+              <span>Operations Director, Lekki Corporate Catering (Illustrative)</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Enquiry Form Section -->
+    <section class="section section--cream" id="contact">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow">Get In Touch</span>
+          <h2 class="section-title">Request a Wholesale Quote</h2>
+          <p class="section-subtitle">
+            Fill out the form below to test the client-side validation and demo submission preview, or use the WhatsApp enquiry link.
+          </p>
+        </header>
+
+        <div class="contact-grid">
+          <!-- Direct Contact Details & Placeholder Warning -->
+          <aside class="contact-info-card">
+            <h3>Lagos Trade Desk</h3>
+            <p>Fictional sample contact details shown below — replace these in <code>index.html</code> and <code>script.js</code> with your real business information.</p>
+
+            <div class="contact-details">
+              <div class="contact-detail-item">
+                <strong>Warehouse Hub (Fictional Address)</strong>
+                <span>Plot 14, Food Logistics Crescent, Ikeja Industrial Area, Lagos</span>
+              </div>
+              <div class="contact-detail-item">
+                <strong>Dispatch Hours</strong>
+                <span>Monday – Saturday, 7:30 AM – 5:30 PM WAT</span>
+              </div>
+              <div class="contact-detail-item">
+                <strong>Email (Example Placeholder)</strong>
+                <a href="mailto:orders@lagosprimefoods.example">orders@lagosprimefoods.example</a>
+              </div>
+              <div class="contact-detail-item">
+                <strong>WhatsApp Phone (Placeholder)</strong>
+                <span>+234 800 000 0000 (Replace before launch)</span>
+              </div>
+            </div>
+
+            <div class="whatsapp-notice">
+              <p>
+                <strong>Beginner Setup Tip:</strong> The WhatsApp links currently point to placeholder number <code>2348000000000</code>. See <code>README.md</code> for step-by-step replacement instructions.
+              </p>
+              <a
+                class="btn btn--whatsapp btn--sm"
+                href="https://wa.me/2348000000000?text=Hello%20Lagos%20Prime%20Foods%2C%20I%20would%20like%20to%20discuss%20a%20wholesale%20order."
+                target="_blank"
+                rel="noopener noreferrer"
+                data-whatsapp-link
+              >
+                Open Placeholder WhatsApp Chat
+              </a>
+            </div>
+          </aside>
+
+          <!-- Validated Demo Enquiry Form -->
+          <div class="contact-form-card">
+            <form id="enquiry-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
+                  <input
+                    id="full-name"
+                    name="fullName"
+                    type="text"
+                    placeholder="e.g. Folake Adeyemi"
+                    required
+                    autocomplete="name"
+                  >
+                  <span class="field-error" id="error-full-name" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="business-name">Business or Buyer Name</label>
+                  <input
+                    id="business-name"
+                    name="businessName"
+                    type="text"
+                    placeholder="e.g. Eko Kitchen or Household Buyer"
+                    autocomplete="organization"
+                  >
+                  <span class="field-error" id="error-business-name" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="phone">Phone / WhatsApp Number <span aria-hidden="true">*</span></label>
+                  <input
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    placeholder="e.g. 0803 123 4567 or +234..."
+                    required
+                    autocomplete="tel"
+                  >
+                  <span class="field-error" id="error-phone" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="e.g. buyer@example.com"
+                    required
+                    autocomplete="email"
+                  >
+                  <span class="field-error" id="error-email" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="product-select">Primary Product of Interest <span aria-hidden="true">*</span></label>
+                  <select id="product-select" name="product" required>
+                    <option value="">-- Choose a staple product --</option>
+                    <option value="Premium Parboiled Long-Grain Rice (50kg Bag)">Premium Parboiled Long-Grain Rice (50kg Bag)</option>
+                    <option value="Oloyin Honey Beans (50kg Bag)">Oloyin Honey Beans (50kg Bag)</option>
+                    <option value="Ijebu & Golden Yellow Garri (50kg Sack)">Ijebu &amp; Golden Yellow Garri (50kg Sack)</option>
+                    <option value="Pure Red Palm Oil (25 Litres Keg)">Pure Red Palm Oil (25 Litres Keg)</option>
+                    <option value="Dried Yellow Maize (50kg Bag)">Dried Yellow Maize (50kg Bag)</option>
+                    <option value="Shelled Egusi Melon Seeds (25kg Bag)">Shelled Egusi Melon Seeds (25kg Bag)</option>
+                    <option value="Mixed Wholesale Order">Mixed Wholesale Order (Multiple Items)</option>
+                  </select>
+                  <span class="field-error" id="error-product" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="quantity">Estimated Quantity (Bags / Kegs) <span aria-hidden="true">*</span></label>
+                  <input
+                    id="quantity"
+                    name="quantity"
+                    type="number"
+                    min="1"
+                    max="5000"
+                    placeholder="e.g. 10"
+                    required
+                  >
+                  <span class="field-error" id="error-quantity" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group form-group--full">
+                  <label for="message">Delivery Location &amp; Notes <span aria-hidden="true">*</span></label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="Share your Lagos delivery area (e.g. Yaba, Lekki, Ikeja) and any packaging notes..."
+                    required
+                  ></textarea>
+                  <span class="field-error" id="error-message" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-footer">
+                <p class="form-demo-note">
+                  <strong>Demo Form:</strong> Validates locally in your browser. Nothing is sent to a server.
+                </p>
+                <button class="btn btn--accent" type="submit">Submit Demo Enquiry</button>
+              </div>
+            </form>
+
+            <!-- Live Feedback Box (hidden until submit) -->
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">Lagos Prime Foods</div>
+          <p>
+            A beginner-friendly, commercial-quality static website showcase for a fictional Nigerian wholesale food distributor. Built with semantic HTML5, CSS3, and vanilla JavaScript.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#products">Product Catalogue</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#how-to-order">Ordering Steps</a></li>
+            <li><a href="#contact">Contact &amp; Quote</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Featured Staples</h3>
+          <ul class="footer-links">
+            <li><a href="#products">Parboiled Long-Grain Rice</a></li>
+            <li><a href="#products">Oloyin Honey Beans</a></li>
+            <li><a href="#products">Ijebu &amp; Yellow Garri</a></li>
+            <li><a href="#products">Pure Red Palm Oil</a></li>
+            <li><a href="#products">Yellow Maize &amp; Egusi</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> Lagos Prime Foods — Fictional Demo Website.</span>
+        <span>All prices &amp; testimonials are illustrative samples only.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast feedback banner when user selects a product -->
+  <div class="toast" id="enquiry-toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
